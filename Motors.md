@@ -22,3 +22,10 @@ Each of the motor parameter were determinate experimentally:
    For V=1V, I=0.16A -> during t=1min N=27rpm -> w=2.72rad/s 
 
    then Ke=0.29 for both motors
+
+Before the controller programming we need to do a simulation of the motors, we used MATLAB to do that simulation. As a result of the simulation we obtained 
+
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Step_response_M_R_N.jpg"  alt= "Motor diagram" height="400" width = "700">
+
+
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Step_response_M_V_B.jpg"  alt= "Motor diagram" height="400" width = "700">
