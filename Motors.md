@@ -21,4 +21,4 @@ Each of the motor parameter were determinate experimentally:
 
    For V=1V, I=0.16A -> during t=1min N=27rpm -> w=2.72rad/s 
 
-   then Ke=0.29
+   then Ke=0.29 for both motors
