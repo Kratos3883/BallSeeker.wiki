@@ -2,8 +2,12 @@ Lo primero que se hizo es el modelado de los motores con los que se trabajó par
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/MathModel_DCmotor.jpg"  alt= "Motor diagram" height="400" width = "500"> 
 
-Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a un chasis redondo, en el siguiente link se presentan sus especificaciones ([datashhet motores DC](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Documentacion/Chassis_Pololu/rrc01a_user_guide.pdf)).
+Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a un chasis redondo, en el siguiente link se presentan sus especificaciones ([datasheet motores DC](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Documentacion/Chassis_Pololu/rrc01a_user_guide.pdf)).
 
+Los parámetros necesarios para realizar el modelo son 
+   * Resistencia de armadura (Ra)
+   * Inductancia de armadura (La)
+   * 
 Each of the motor parameter were determinate experimentally:
 * Ra, Armature Resistance, was found through the VI characteristic curve of the motor while the axis motor was stopped, the result was a straight line and the slope of this curve is the Ra needed. Ra= 1.09+-0.02 Ohms.
 
