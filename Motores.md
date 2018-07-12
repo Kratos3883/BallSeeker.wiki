@@ -1,4 +1,4 @@
-
+Lo primero que debe hacerse es el modelo 
 
 The first thing that should be get done is the motors model, we are working with two DC motors (M_r/n and M_v/b) which simplified model is shown in the next figure
 
