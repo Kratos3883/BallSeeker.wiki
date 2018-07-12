@@ -1,0 +1,3 @@
+Una de las partes fundamentales en el diseño e implementación del BallSeeker Robot es el control de posición y velocidad, which will be the path that the robot will follow, how that path would be designed, which the ideal velocity must be, how to turn right or left and how to keep track of the robot are elements of this control. In the below figure it is showed the Block Diagram of the position-velocity control.
+
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/project%20flow%20diagram.png"  alt= "Diagrama de Bloques" height="400" width = "500"> 
