@@ -7,7 +7,8 @@ Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a 
 Los parámetros necesarios para realizar el modelo son 
    * Resistencia de armadura (Ra)
    * Inductancia de armadura (La)
-   * 
+   * Fuerza contraelectromotriz (Vemf)
+   * Constante electromotriz (Ke)
 Each of the motor parameter were determinate experimentally:
 * Ra, Armature Resistance, was found through the VI characteristic curve of the motor while the axis motor was stopped, the result was a straight line and the slope of this curve is the Ra needed. Ra= 1.09+-0.02 Ohms.
 
