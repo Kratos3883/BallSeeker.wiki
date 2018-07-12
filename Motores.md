@@ -1,8 +1,8 @@
-Lo primero que debe hacerse es el modelo 
-
-The first thing that should be get done is the motors model, we are working with two DC motors (M_r/n and M_v/b) which simplified model is shown in the next figure
+Lo primero que se hizo es el modelado de los motores con los que se trabajó para determinar el tiempo de respuesta de estos y así implementar un controlador para procurar movimientos suaves y lo más precisos posibles. En la siguiente figura se presenta el modelo simplificado de un motor DC.
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/MathModel_DCmotor.jpg"  alt= "Motor diagram" height="400" width = "500"> 
+
+Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a un chasis redondo, en el siguiente link se presentan sus especificaciones ([datashhet motores DC](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Documentacion/Chassis_Pololu/rrc01a_user_guide.pdf)).
 
 Each of the motor parameter were determinate experimentally:
 * Ra, Armature Resistance, was found through the VI characteristic curve of the motor while the axis motor was stopped, the result was a straight line and the slope of this curve is the Ra needed. Ra= 1.09+-0.02 Ohms.
