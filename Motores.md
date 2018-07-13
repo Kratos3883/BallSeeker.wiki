@@ -10,8 +10,11 @@ Los parámetros necesarios para realizar el modelo son:
    * Fuerza contraelectromotriz (Vemf)
    * Constante de fuerza contraelectromotriz (Ke)
    * Constante de torque (Kt)
-Todas estas constantes son medidas de forma experimental pues los parámetros especificados por el fabricante cambian de ejemplar en ejemplar:
-Each of the motor parameter were determinate experimentally:
+Todas estas constantes son medidas de forma experimental pues los parámetros especificados por el fabricante cambian de ejemplar en ejemplar.
+ - Ra se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
+
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.jpg"  alt= "motor VI" height="400" width = "500">
+
 * Ra, Armature Resistance, was found through the VI characteristic curve of the motor while the axis motor was stopped, the result was a straight line and the slope of this curve is the Ra needed. Ra= 1.09+-0.02 Ohms.
 
 * La, armature inductance, some manufactures establish this parameter about hundred micro Henry and we measured 286uH for M_r/n and 330uH for M_v/b.
