@@ -16,7 +16,7 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.jpg"  alt= "motor VI" height="400" width = "500">
 
-La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para r_n Ra=1.9 Ohms.
+ La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para r_n Ra=1.9 Ohms.
 
  - La fue determinado utilizando un dispositivo dispuesto para esto, resultando 300uH para cada motor.
 
