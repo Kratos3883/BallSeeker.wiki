@@ -23,18 +23,11 @@ La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para 
 
                                     Vemp=Kew      T=Kti
 
- - Vemp es una variable que cambia con la rapidez del motor, leyendo la malla del modelo, V-RaI=Vemp (considerando que el inductor es un corto circuito) por lo que para d
-* Vemp,Electromotive force, is a result of the motor motion and it depends on the incoming voltage.
+  En las unidades adecuadas estas dos constantes tienen el mismo valor por lo que Ke=Kt=K y para poder determinarlas se conoce Vemp para luego determinar su valor de forma indirecta.
 
-   V-RaI=Vemp, considering the inductor as a short circuit.
+ - Vemp es una variable que cambia con la rapidez del motor, leyendo la malla del modelo V-RaI=Vemp (considerando que el inductor es un corto circuito), por lo que para determinarlo se contaron las revoluciones por minuto del motor a distintos voltajes de entrada, con la corriente que consumía y la Ra conocida del apartado anterior, se obtuvo que en el motor v_b K=0.34 V/(rad/s) y para el motor r_n K=0.32 V/(rad/s)
 
-* Ke, this constant is the relationship between angular velocity (w) and Vemp.
 
-   Vemp=Kew
-
-   For V=1V, I=0.16A -> during t=1min N=27rpm -> w=2.72rad/s 
-
-   then Ke=0.29 for both motors
 
 Before the controller programming we need to do a simulation of the motors, we used MATLAB to do that simulation. As a result of the simulation we obtained 
 
