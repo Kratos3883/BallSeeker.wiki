@@ -6,10 +6,15 @@ Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a 
 
 Los parámetros necesarios para realizar el modelo son:
      * Resistencia de armadura (Ra)
+
      * Inductancia de armadura (La)
+
      * Fuerza contraelectromotriz (Vemf)
+
      * Constante de fuerza contraelectromotriz (Ke)
+
      * Constante de torque (Kt)
+
 Todas estas constantes son medidas de forma experimental pues los parámetros especificados por el fabricante cambian de ejemplar en ejemplar.
  - **Ra** se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
 
