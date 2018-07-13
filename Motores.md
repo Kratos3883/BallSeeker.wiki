@@ -5,11 +5,11 @@ Lo primero que se hizo es el modelado de los motores con los que se trabajó par
 Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a un chasis redondo, en el siguiente link se presentan sus especificaciones ([datasheet motores DC](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Documentacion/Chassis_Pololu/rrc01a_user_guide.pdf)).
 
 Los parámetros necesarios para realizar el modelo son:
-    * Resistencia de armadura (Ra)
-    * Inductancia de armadura (La)
-    * Fuerza contraelectromotriz (Vemf)
-    * Constante de fuerza contraelectromotriz (Ke)
-    * Constante de torque (Kt)
+ * Resistencia de armadura (Ra)
+ * Inductancia de armadura (La)
+ * Fuerza contraelectromotriz (Vemf)
+ * Constante de fuerza contraelectromotriz (Ke)
+ * Constante de torque (Kt)
 
 Todas estas constantes son medidas de forma experimental pues los parámetros especificados por el fabricante cambian de ejemplar en ejemplar.
  - **Ra** se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
