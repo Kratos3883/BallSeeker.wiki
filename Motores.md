@@ -27,7 +27,7 @@ La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para 
 
  - Vemp es una variable que cambia con la rapidez del motor, leyendo la malla del modelo V-RaI=Vemp (considerando que el inductor es un corto circuito), por lo que para determinarlo se contaron las revoluciones por minuto del motor a distintos voltajes de entrada, con la corriente que consumía y la Ra conocida del apartado anterior, se obtuvo que en el motor v_b K=0.34 V/(rad/s) y para el motor r_n K=0.32 V/(rad/s)
 
-Con los parámetros del modelo se realizó el modelado en MATLAB ([Scipt disponible](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Modelado_motores.m)) y como entrada un escalón de amplitud 1.1V el modelo arrojó la siguiente respuesta: 
+Con los parámetros del modelo se realizó el modelado en MATLAB ([Scipt disponible](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Modelado_motores.m))con un escalón de amplitud 1.1V como entrada. El modelo arrojó la siguiente respuesta: 
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Step_response_M_R_N.jpg"  alt= "Motor diagram" height="400" width = "700">
 
