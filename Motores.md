@@ -32,7 +32,7 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
 
 Con los parámetros del modelo se realizó el modelado en MATLAB ([Scipt disponible](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Modelado_motores.m))con un escalón de amplitud 1.1V como entrada. El modelo arrojó la siguiente respuesta: 
 
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Step_response_M_R_N.jpg"  alt= "Motor diagram" height="400" width = "700">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/motores_step_resp.jpg"  alt= "Modelo motores" height="400" width = "700">
 
+El motor r_n tiene un máximo sobrepico de 23%, tiempo de establecimiento de 1.47ms y error en estado estacionario de 9%  mientras que el motor v_b no tiene sobrepico, tiempo de respuesta de 1.14ms y error en estado estacionario de prácticamente 0%. El error en estado estacionario del motor r_n significó una diferencia en el dutycycle de la onda PWM que alimentaba al driver del motor.
 
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Step_response_M_V_B.jpg"  alt= "Motor diagram" height="400" width = "700">
