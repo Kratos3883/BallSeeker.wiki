@@ -20,6 +20,7 @@ La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para 
  - La fue determinado utilizando un dispositivo dispuesto para esto, resultando 300uH para cada motor.
 
  - Ke y Kt son constantes que relacionan voltaje con revoluciones(w) y torque con corriente respectivamente
+
                                     Vemp=Kew      T=Kti
 
  - Vemp es una variable que cambia con la rapidez del motor, leyendo la malla del modelo, V-RaI=Vemp (considerando que el inductor es un corto circuito) por lo que para d
