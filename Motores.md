@@ -11,14 +11,17 @@ Los parámetros necesarios para realizar el modelo son:
    * Constante de fuerza contraelectromotriz (Ke)
    * Constante de torque (Kt)
 Todas estas constantes son medidas de forma experimental pues los parámetros especificados por el fabricante cambian de ejemplar en ejemplar.
- - Ra se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
+ - **Ra** se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.jpg"  alt= "motor VI" height="400" width = "500">
 
-* Ra, Armature Resistance, was found through the VI characteristic curve of the motor while the axis motor was stopped, the result was a straight line and the slope of this curve is the Ra needed. Ra= 1.09+-0.02 Ohms.
+La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para r_n Ra=1.9 Ohms.
 
-* La, armature inductance, some manufactures establish this parameter about hundred micro Henry and we measured 286uH for M_r/n and 330uH for M_v/b.
+ - La fue determinado utilizando un dispositivo dispuesto para esto, resultando 300uH para cada motor.
 
+ - Ke y Kt son constantes que relacionan voltaje con revoluciones y torque respectivamente (
+
+ - Vemp es una variable que cambia con la rapidez del motor, leyendo la malla del modelo, V-RaI=Vemp (considerando que el inductor es un corto circuito) por lo que para d
 * Vemp,Electromotive force, is a result of the motor motion and it depends on the incoming voltage.
 
    V-RaI=Vemp, considering the inductor as a short circuit.
