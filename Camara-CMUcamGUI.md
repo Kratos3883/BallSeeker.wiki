@@ -4,49 +4,26 @@ El codigo implementado para la deteccion inicial de color se explica en este apa
 
 Esto anterior surge por la necesidad de hacerle tracking al objeto de un determinado color, lo cual se realiza con el comando "TC"(Track Color), el cual recibe los paramentros de color del objeto al que se va a hacer tracking y devuelve la trama que contiene los valores de posicion requeridos con respecto al eje de la camara. La combinacion de ambos procesos (GM y TC) genera entonces 
 
- 
+Se creo una funcion llamada "Reconfiguracion_Facial", encargada de realizar el proceso de seteo y envio de comandos a la camara. Funciona de la siguiente manera:
+
 ```c
 void Reconfiguracion_Facial()
-  {
-	 	  
-	  AS1_SendChar('\r'); //limpiar info en cámara
-	  
-	  margarita = 0;
-	  
-	  while(margarita == 0)
-	  {
-	    if (estado_cam== 1){    //
-	      for(i = 0; i < Reg_len; i++){
-	        CodError = AS1_SendChar(Reg_code[i]);	//Configuración de registros
-	        //Cpu_Delay100US(1);
-	      }
-	      margarita = 1;
-	      estado_cam = 0;
-	    }
-	  }	    
+```
 
-	  while(margarita == 1)	
-	  {
-	    if(estado_cam == 1)
-	      {
-		 	AS1_SendChar('G');
-		  	AS1_SendChar('M');
-		  	AS1_SendChar('\r');
-		  	estado_cam = 0;
-	        margarita = 0;
-	      }
-	  }
-	  
-	  while(margarita == 0)	
-	  {
-	    if(estado_cam == 1)
-	      {
-	        CodError = AS1_SendChar('\r');	//limpiar info en cámara
-	        estado_cam = 0;
-	        margarita = 1;
-	      }
-	  }
-	  	  
+Se borra la informacion en la camara con el comando CR ó '\r'
+```c
+	  AS1_SendChar('\r')
+```
+Luego se le hace el llamado con el comando "GM". ("margarita" se utiliza como variable auxilia para entrar en distintos ciclos)
+```c
+          AS1_SendChar('G');
+          AS1_SendChar('M');
+	  AS1_SendChar('\r');
+          margarita = 1;
+```
+
+
+```c	 
 	  while(margarita == 1)	
 	  {
 	    if (estado_cam== 1){    //recibe dos puntos, espera una orden
@@ -94,9 +71,5 @@ void Reconfiguracion_Facial()
 		    margarita = 0;
 		    estado_cam = 0;
 	    
-	    }
-
-	  }
-
-}
+```
 ```
