@@ -2,13 +2,11 @@ El algoritmo funciona modelando los objetivos y los obstáculos como fuentes de 
 
 ## Potencial atractivo:
 
-$$Uobj = \sum\limits_i k_{obj_i} * r_{obj_i}^2$$
-
+![Potencial cuadrático][https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/potencial_cuadratico.png]
 
 ## Potencial atractivo:
 
-$$Uobs = \sum\limits_i k_{obs_i} * r_{obs_i}^{-1}$$
-
+![Potencial inverso][https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/potencial_inverso.png]
 
 ## Posibles mejoras:
 - Utilizar una ventana de integración de tamaño mayor a 1
