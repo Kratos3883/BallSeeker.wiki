@@ -26,6 +26,17 @@ A partir de aquí, se puede calcular el campo de velocidades.
 
 En nuestro caso, se ha utilizado una ventana de integración de tamaño 1, por lo que nuestro campo de velocidades no es más que un reescalamiento de dt/m del campo de fuerzas. Se ha utilizado dt = 0.1 y m = 1.
 
+A continuación se muestra un ejemplo del campo de velocidad generado por un objetivo en la esquina superior derecha de la cancha y tres obstáculos alineados, formando una recta vertical.
+
+#### Campo de velocidades:
+![Campo de velocidades](https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/ejemplo1.png)
+
+#### Campo de velocidades normalizado:
+![Campo de velocidades normalizado](https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/ejemplo1_normalizado.png)
+
+#### Campo de velocidades normalizado en una cancha más pequeña (kobs = 550):
+![Campo de velocidades normalizado sobre una cancha más pequeña](https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/ejemplo1_normalizado_zoom.png)
+
 ## Control angular
 
 Se parte de un PWM base de 40%, para cada motor. Se ha implementado un controlador proporcional, tal que dependiendo del error angular en la orientación del carro, el PWM de cada motor pueda variar entre 0% y 80% para corregir este error.
