@@ -1,5 +1,15 @@
 El algoritmo funciona modelando los objetivos y los obstáculos como fuentes de potencial, con lo que se puede calcular el campo de fuerzas y el campo de velocidades correspondientes.
 
+## Potencial atractivo:
+
+$$Uobj = \sum\limits_i k_{obj_i} * r_{obj_i}^2$$
+
+
+## Potencial atractivo:
+
+$$Uobs = \sum\limits_i k_{obs_i} * r_{obs_i}^{-1}$$
+
+
 ## Posibles mejoras:
 - Utilizar una ventana de integración de tamaño mayor a 1
 - Sustituir el potencial inverso por un potencial cuadrático inverso
