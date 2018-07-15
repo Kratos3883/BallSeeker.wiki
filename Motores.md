@@ -66,7 +66,7 @@ void SetPWM_v_b(unsigned short porc, bool dir)
 ```
 
 
-En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente.
+En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente. 
 
 
 
@@ -79,10 +79,12 @@ En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en
 #define PWMb_v_b 510
 ```
 
-Cabe detacar que para ir hacia adelante con mayor velocidad era necesario diminuir PWMf_r_n y PWMf_v_b mientras que para ir hacia atras más rápido PWMb_r_n y PWMb_v_b debían aumentar. La función PWMx_SetDutyUS(porc) le asigna a la onda PWM el tiempo de alza de la señal, cuando se superponen la onda PWM y TTL en el driver se hace una diferencia entre ellas entonces: 
- * Si carro va hacia adelante 
+La onda de PWM era una onda cuadrada de 1ms de período y la función función PWMx_SetDutyUS(porc) le asigna a la onda PWM el tiempo de alza de la señal 
+ * Si carro va hacia adelante y se le asigna 30% de duty cycle a la onda PWM del micro, en el controlador ocurre que:
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM adelante.png"  alt= "PWM adelante" height="400" width = "500">
+Como resultado el carro andará como si se le hubiese pedido avanzar a 70% de su velocidad máxima por lo que PWMf_r_n y PWMf_v_b deben ser números más bajos si se quiere ir más rápido 
 
-
- * Si carro va hacia atras
+ * Si carro va hacia atras y se le asigna 30% de duty cycle a la onda PWM del micro, en el controlador ocurre que:
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM atras.png"  alt= "PWM atras" height="400" width = "500">
+
+Como resultado el carro andará como si se le hubiese pedido avanzar a 30% de su velocidad máxima por lo que PWMb_r_n y PWMb_v_b deben ser números más altos si se quiere ir más rápido. 
