@@ -39,5 +39,5 @@ Con los parámetros definidos se realizó el modelado en MATLAB ([Scipt disponib
 
 El motor r_n tiene un máximo sobrepico de 23%, tiempo de establecimiento de 1.47ms y error en estado estacionario de 9%  mientras que el motor v_b no tiene sobrepico, tiempo de respuesta de 1.14ms y error en estado estacionario de prácticamente 0%. El error en estado estacionario del motor r_n significó una diferencia en el dutycycle de la onda PWM que alimentaba al driver de cada motor.
 
-
+Para procurar el movimiento de cada motor se utilizó un integrado que en su interior tenía dos puentes H, 
 
