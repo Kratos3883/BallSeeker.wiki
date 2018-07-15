@@ -39,5 +39,8 @@ Con los parámetros definidos se realizó el modelado en MATLAB ([Scipt disponib
 
 El motor r_n tiene un máximo sobrepico de 23%, tiempo de establecimiento de 1.47ms y error en estado estacionario de 9%  mientras que el motor v_b no tiene sobrepico, tiempo de respuesta de 1.14ms y error en estado estacionario de prácticamente 0%. El error en estado estacionario del motor r_n significó una diferencia en el dutycycle de la onda PWM que alimentaba al driver de cada motor.
 
-Para procurar el movimiento de cada motor se utilizó un integrado que en su interior tenía dos puentes H, 
+Para procurar el movimiento de cada motor se utilizó un integrado que en su interior tenía dos puentes H ([L293D](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Documentacion/l293.pdf))
 
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/L293D.png"  alt= "L293D" height="400" width = "700">
+
+En las entradas 1A se conectó la salida del PWM del microcontrolador y la 2A la salida TTL del micro, cuando 2A es "0" el motor avanza hacia adelante y cuando es "1" el motor anda hacia atrás. 1A y 2A pueden invertirse, lo importante es que una sea PWM y la otra TTL para lograr la inversión del giro del motor en ambos sentidos.
