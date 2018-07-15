@@ -65,10 +65,10 @@ void SetPWM_v_b(unsigned short porc, bool dir)
 
 En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente
 
-`
+```c
 #define PWMf_r_n 423
 #define PWMf_v_b 450
 #define PWMb_r_n 530
 #define PWMb_v_b 510
-`
+```
 
