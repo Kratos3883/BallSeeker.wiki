@@ -10,7 +10,7 @@ Los parámetros necesarios para realizar el modelo son:
  * Fuerza contraelectromotriz (Vemf)
  * Constante de fuerza contraelectromotriz (Ke)
  * Constante de torque (Kt)
- *Inercia del motor (Ja)
+ * Momento de inercia (Ja)
 
 Todas estas constantes son medidas de forma experimental pues los parámetros especificados por el fabricante cambian de ejemplar en ejemplar.
  - **Ra** se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
@@ -31,9 +31,9 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
 
  - **Vemp** cambia con la rapidez del motor, leyendo la malla del modelo V-RaI=Vemp (considerando que el inductor es un corto circuito), por lo que para determinarlo se contaron las revoluciones por minuto del motor a distintos voltajes de entrada, con la corriente que consumía y la Ra conocida del apartado anterior, se obtuvo que en el motor v_b K=0.34 V/(rad/s) y para el motor r_n K=0.32 V/(rad/s)
 
- -**Ja** 
+ - Para conocer el mometno de inercia del motor, se calculó el momento de inercia del eje (Jeje= mr^2/2) del motor y considerando que la relación de dientes en los engranajes de la transmisión era 203 Ja=m(203r)^2=19.309x10^6 [Kg*m^2]
 
-Con los parámetros del modelo se realizó el modelado en MATLAB ([Scipt disponible](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Modelado_motores.m))con un escalón de amplitud 1.1V como entrada. El modelo arrojó la siguiente respuesta: 
+Con los parámetros definidos se realizó el modelado en MATLAB ([Scipt disponible](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Modelado_motores.m)) con un escalón de amplitud 1.1V como entrada. El modelo arrojó la siguiente respuesta: 
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/motores_step_resp.jpg"  alt= "Modelo motores" height="400" width = "700">
 
