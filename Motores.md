@@ -44,3 +44,30 @@ Para procurar el movimiento de cada motor se utilizó un integrado que en su int
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/L293D.png"  alt= "L293D" height="400" width = "500">
 
 En las entradas 1A se conectó la salida del PWM del microcontrolador y la 2A la salida TTL del micro, cuando 2A es "0" el motor avanza hacia adelante y cuando es "1" el motor anda hacia atrás. 1A y 2A pueden invertirse, lo importante es que una sea PWM y la otra TTL para lograr la inversión del giro del motor en ambos sentidos.
+
+Para setear el porcentaje de dutycycle que le correspondía a cada onda PWM se utilizaron las funciones en [main.c](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/main.c) SetPWM_v_b y SetPWM_r_n
+
+`void SetPWM_v_b(unsigned short porc, bool dir)
+{
+  	PWM2_SetDutyUS(porc);
+	Bit2_PutVal(dir);
+	Bit4_PutVal(dir);
+	
+}
+void SetPWM_v_b(unsigned short porc, bool dir)
+{
+  	PWM1_SetDutyUS(porc);
+	Bit1_PutVal(dir);
+	Bit3_PutVal(dir);
+	
+}`
+
+En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente
+
+`
+#define PWMf_r_n 423
+#define PWMf_v_b 450
+#define PWMb_r_n 530
+#define PWMb_v_b 510
+`
+
