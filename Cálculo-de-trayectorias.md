@@ -2,11 +2,11 @@ El algoritmo funciona modelando los objetivos y los obstáculos como fuentes de 
 
 ## Potencial atractivo:
 
-![Potencial cuadrático][https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/potencial_cuadratico.png]
+![Potencial cuadrático](https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/potencial_cuadratico.png)
 
 ## Potencial atractivo:
 
-![Potencial inverso][https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/potencial_inverso.png]
+![Potencial inverso](https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/potencial_inverso.png)
 
 ## Posibles mejoras:
 - Utilizar una ventana de integración de tamaño mayor a 1
