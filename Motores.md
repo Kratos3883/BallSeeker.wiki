@@ -66,14 +66,23 @@ void SetPWM_v_b(unsigned short porc, bool dir)
 ```
 
 
-En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente
+En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente.
 
 
 
 ```c
-#define PWMf_r_n 423
+//Ir hacia adelante
+#define PWMf_r_n 423  
 #define PWMf_v_b 450
+//Ir hacia atrás
 #define PWMb_r_n 530
 #define PWMb_v_b 510
 ```
 
+Cabe detacar que para ir hacia adelante con mayor velocidad era necesario diminuir PWMf_r_n y PWMf_v_b mientras que para ir hacia atras más rápido PWMb_r_n y PWMb_v_b debían aumentar. La función PWMx_SetDutyUS(porc) le asigna a la onda PWM el tiempo de alza de la señal, cuando se superponen la onda PWM y TTL en el driver se hace una diferencia entre ellas entonces: 
+ * Si carro va hacia adelante 
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM adelante.png"  alt= "PWM adelante" height="400" width = "500">
+
+
+ * Si carro va hacia atras
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM atras.png"  alt= "PWM atras" height="400" width = "500">
