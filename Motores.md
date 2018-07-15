@@ -47,7 +47,8 @@ En las entradas 1A se conectó la salida del PWM del microcontrolador y la 2A la
 
 Para setear el porcentaje de dutycycle que le correspondía a cada onda PWM se utilizaron las funciones en [main.c](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/main.c) SetPWM_v_b y SetPWM_r_n
 
-`void SetPWM_v_b(unsigned short porc, bool dir)
+```c
+void SetPWM_v_b(unsigned short porc, bool dir)
 {
   	PWM2_SetDutyUS(porc);
 	Bit2_PutVal(dir);
@@ -60,7 +61,7 @@ void SetPWM_v_b(unsigned short porc, bool dir)
 	Bit1_PutVal(dir);
 	Bit3_PutVal(dir);
 	
-}`
+}```
 
 En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente
 
