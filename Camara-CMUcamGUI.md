@@ -16,10 +16,9 @@ S Rmean Gmean Bmean Rdeviation Gdeviation Bdeviation\r
 Otro comando importante es *Track color* (TC), TC seguido del color que se desea trackear le indica a la cámara que al ubicar ese color en su panorama devuelva al usuario la posición del centro del objeto. 
 
 
-`
-TC R+ R- G+ G- B+ B-
-M mx my x1 y1 x2 y2 pixels confidence\r
-`
+`TC R+ R- G+ G- B+ B-`
+
+`M mx my x1 y1 x2 y2 pixels confidence\r`
 
 
 R+, B+, G+ y R-, G-, B- son los valores máximo y mínimo de rojo, verde y azul que puede tener el color que se busca. 
