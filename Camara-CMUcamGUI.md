@@ -1,6 +1,8 @@
 # Seteo y manejo de la camara CMUcamGUI
 
-El codigo implementado para la deteccion inicial de color se explica en este apartado. Se parte del principio de que la camara posee un comando llamado "GM"(Get Mean), que al ser enviado a la camara, esta retorna el primer color que se le presente y devuelve una trama con los valores promedio del color del objeto, una trama del tipo S para ser precisos,conformada de la siguiente forma:
+El codigo implementado para la deteccion inicial de color se explica en este apartado. 
+
+Se partio del principio de que la camara posee un comando llamado "GM"(Get Mean), que al ser enviado a la camara, esta retorna el primer color que se le presente y devuelve una trama con los valores promedio del color del objeto, una trama del tipo S para ser precisos,conformada de la siguiente forma:
 
 `
 S Rmean Gmean Bmean Rdeviation Gdeviation Bdeviation\r
@@ -24,15 +26,18 @@ Se borra la informacion en la camara con el comando CR ó '\r'
 ```c
 	  AS1_SendChar('\r')
 ```
-Luego se le hace el llamado con el comando "GM". ("margarita" se utiliza como variable auxilia para entrar en distintos ciclos)
+Luego se le hace el llamado con el comando "GM". ("margarita" se utiliza como variable auxiliar para entrar en distintos ciclos)
 ```c
           AS1_SendChar('G');
           AS1_SendChar('M');
 	  AS1_SendChar('\r');
           margarita = 1;
 ```
-
-
+Finalmente se envian constantemente los parametros con los cuales hacer tracking dinamicamente. Se hace de la siguiente forma: 
+```c	
+TC SRmin SRmax SGmin SGmax SBmin SBmax\r
+```
+A continuacion se muestra el codigo:
 ```c	 
 	  while(margarita == 1)	
 	  {
