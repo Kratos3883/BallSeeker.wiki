@@ -6,7 +6,7 @@ Inicialmente se le cambio el nombre (eb501-SER -> Atreus) utilizando el comando 
 set name value<CR> 
 `
 
-Luego, los datos recibidos por bluetooth fueorn tratados como si hubiesen sido recibidos por puerto serial, se utiliza el comando en el microcontrolador 
+Luego, los datos recibidos por bluetooth fueron tratados como si hubiesen sido recibidos por puerto serial, se utiliza el comando AS2_RecvChar() en el microcontrolador: 
 
 ```c
 void  AS2_OnRxChar(void)
@@ -33,5 +33,22 @@ void  AS2_OnRxChar(void)
 }
 ```
 
+Desde el pathplanner se envía desde el puerto rfcomm0, puerto que maneja los protocolos para transmisión bluetooth.
 
-Posteriormente se hicieron distintas pruebas con el programa RealTerm para verificar que se estaba recibiendo lo que se enviaba por este canal de comunicacion. Por ultimo, se conecto con la PC encargada del procesamiento. 
+```python
+ser = serial.Serial(
+	    port='/dev/rfcomm0',
+	    baudrate=9600,
+	    parity=serial.PARITY_NONE,
+	    stopbits=serial.STOPBITS_ONE,
+	    bytesize=serial.EIGHTBITS
+	)
+
+try:
+    if ser.isOpen():
+        ser.close()
+    ser.open()
+except Exception:
+    print('Error abriendo el puerto')
+
+```
