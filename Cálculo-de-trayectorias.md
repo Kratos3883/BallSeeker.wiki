@@ -58,7 +58,7 @@ Se parte de un PWM base de 40%, para cada motor. Se ha implementado un controlad
 - Agregar control lineal de velocidades, no sólo angular
 - Utilizar un algoritmo de relajación para suavizar la curva del potencial repulsivo alrededor de los obstáculos
 
-```
+``` python
 # Ejemplo de algoritmo de relajación para suavizar la curva del potencial alrededor de los obstáculos
 for i in range(10):
     for j in range(22):
