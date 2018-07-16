@@ -1,6 +1,6 @@
 Para determinar la forma de la curva que describe el comportamiento del sensor de proximidad Sharp se utilizó una cinta métrica, de un lado el sensor y del otro una hoja blanca, centímetro a centímetro se registró el valor del voljate de salida del sensor y al graficar los resultados se obtuvo:
 
-![Curva de caracterización](https://github.com/Kratos3883/BallSeeker/tree/master/Wiki/sharp.png)
+![Curva de caracterización](https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/sharp.png)
 
 Como se puede apreciar, a medida que algún objeto se acerca a más de 6cm del sensor ocurre una degeneración de la curva, es decir, objetos entre 0 y 6cm producen los mismo valores de voltaje que objetos entre 6 y 16cm, por esta razón se decidió trabajar con distancias mayores a 6cm.
 
