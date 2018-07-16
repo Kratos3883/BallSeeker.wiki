@@ -42,11 +42,11 @@ Luego se le hace el llamado con el comando "GM". ("margarita" se utiliza como va
 	  AS1_SendChar('\r');
           margarita = 1;
 ```
-Finalmente se envian constantemente los parametros con los cuales hacer tracking dinamicamente. Se hace de la siguiente forma: 
+Finalmente se envian constantemente los parametros con los cuales hacer tracking dinámicamente. Se hace de la siguiente forma: 
 ```c	
 TC SRmin SRmax SGmin SGmax SBmin SBmax\r
 ```
-A continuacion se muestra el codigo:
+A continuación se muestra el código:
 ```c	 
 	  while(margarita == 1)	
 	  {
