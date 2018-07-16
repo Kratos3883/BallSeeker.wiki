@@ -11,7 +11,7 @@ S Rmean Gmean Bmean Rdeviation Gdeviation Bdeviation\r
 `
 
 
-*Rmean*, *Bmean* y *Gmean* son los valores promedio de las componentes del color en formato RGB y *Rdesviation*, *Bdesviation* y *Gdesviation* son la desviación estandar de ls componentes del color en formato RGB.
+***Rmean***, ***Bmean*** y ***Gmean*** son los valores promedio de las componentes del color en formato RGB y *Rdesviation*, *Bdesviation* y *Gdesviation* son la desviación estandar de ls componentes del color en formato RGB.
 
 Esto anterior surge por la necesidad de hacerle tracking al objeto de un determinado color, lo cual se realiza con el comando "TC"(Track Color), el cual recibe los parametros de color del objeto al que se va a hacer tracking y devuelve una trama del tipo M que contiene los valores de posicion requeridos con respecto al eje de la camara. La trama M esta conformada de la siguiente forma: 
 
