@@ -35,7 +35,7 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
 
 Con los parámetros definidos se realizó el modelado en MATLAB ([Scipt disponible](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Modelado_motores.m)) con un escalón de amplitud 1.1V como entrada. El modelo arrojó la siguiente respuesta: 
 
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_step_resp.png"  alt= "Modelo motores" height="400" width = "700">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_step_resp.png"  alt= "Modelo motores" height="300" width = "700">
 
 La respuesta transitoria de ambos motores no es sustancialmente diferente, ninguno de los dos tiene un máximo pico representativo y son lo suficientemente rápidos, sin embargo, aun cuando tienen el mismo tiempo de establecimiento 0.8ms, el motor r_n tiene un error en estado estacionario de 9% que el v_b no tiene. El error en estado estacionario del motor r_n significó una diferencia en el duty cycle de la onda PWM que alimentaba al driver de cada motor.
 
