@@ -6,4 +6,4 @@ Inicialmente se le cambio el nombre (eb501-SER -> Atreus) utilizando el comando 
 set name value<CR> 
 `
 
-Posteriormente se conecto con la PC encargada del procesamiento. 
+Posteriormente se hicieron distintas pruebas con el programa RealTerm para verificar que se estaba recibiendo lo que se enviaba por este canal de comunicacion. Por ultimo, se conecto con la PC encargada del procesamiento. 
