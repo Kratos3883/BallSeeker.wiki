@@ -16,7 +16,7 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
  - **Ra** se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
 
 
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.png"  alt= "motor VI" height="400" width = "500">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.png"  alt= "motor VI" height="400" width = "700">
 
 
   La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para r_n Ra=1.9 Ohms.
@@ -81,10 +81,12 @@ En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en
 
 La onda de PWM era una onda cuadrada de 1ms de período y la función función PWMx_SetDutyUS(porc) le asigna a la onda PWM el tiempo de alza de la señal 
  * Si carro va hacia adelante y se le asigna 30% de duty cycle a la onda PWM del micro, en el controlador ocurre que:
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM adelante.png"  alt= "PWM adelante" height="400" width = "500">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM adelante.png"  alt= "PWM adelante" height="400" width = "700">
+
+
 Como resultado el carro andará como si se le hubiese pedido avanzar a 70% de su velocidad máxima por lo que PWMf_r_n y PWMf_v_b deben ser números más bajos si se quiere ir más rápido 
 
  * Si carro va hacia atras y se le asigna 30% de duty cycle a la onda PWM del micro, en el controlador ocurre que:
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM atras.png"  alt= "PWM atras" height="400" width = "500">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/PWM atras.png"  alt= "PWM atras" height="400" width = "700">
 
 Como resultado el carro andará como si se le hubiese pedido avanzar a 30% de su velocidad máxima por lo que PWMb_r_n y PWMb_v_b deben ser números más altos si se quiere ir más rápido. 
