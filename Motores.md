@@ -2,7 +2,7 @@ Lo primero que se hizo es el modelado de los motores con los que se trabajó par
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/MathModel_DCmotor.jpg"  alt= "Motor diagram" height="400" width = "500"> 
 
-Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a un chasis redondo, en el siguiente link se presentan sus especificaciones ([datasheet motores DC](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Documentacion/Chassis_Pololu/rrc01a_user_guide.pdf)).
+Se trabajó con dos motores DC acoplados cada uno a una rueda y ambos sujetos a un chasis redondo, en el siguiente link se presentan sus especificaciones ([datasheet motores DC](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Documentacion/Chassis_Pololu/rrc01a_user_guide.pdf)).
 
 Los parámetros necesarios para realizar el modelo son:
  * Resistencia de armadura (Ra)
@@ -16,7 +16,7 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
  - **Ra** se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
 
 
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.jpg"  alt= "motor VI" height="400" width = "500">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.png"  alt= "motor VI" height="400" width = "500">
 
 
   La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para r_n Ra=1.9 Ohms.
@@ -35,17 +35,17 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
 
 Con los parámetros definidos se realizó el modelado en MATLAB ([Scipt disponible](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Modelado_motores.m)) con un escalón de amplitud 1.1V como entrada. El modelo arrojó la siguiente respuesta: 
 
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/motores_step_resp.jpg"  alt= "Modelo motores" height="400" width = "700">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_step_resp.png"  alt= "Modelo motores" height="400" width = "700">
 
 El motor r_n tiene un máximo sobrepico de 23%, tiempo de establecimiento de 1.47ms y error en estado estacionario de 9%  mientras que el motor v_b no tiene sobrepico, tiempo de respuesta de 1.14ms y error en estado estacionario de prácticamente 0%. El error en estado estacionario del motor r_n significó una diferencia en el dutycycle de la onda PWM que alimentaba al driver de cada motor.
 
-Para procurar el movimiento de cada motor se utilizó un integrado que en su interior tenía dos puentes H ([L293D](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Modelado/Documentacion/l293.pdf))
+Para procurar el movimiento de cada motor se utilizó un integrado que en su interior tenía dos puentes H ([L293D](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Documentacion/l293.pdf))
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/L293D.png"  alt= "L293D" height="400" width = "500">
 
 En las entradas 1A se conectó la salida del PWM del microcontrolador y la 2A la salida TTL del micro, cuando 2A es "0" el motor avanza hacia adelante y cuando es "1" el motor anda hacia atrás. 1A y 2A pueden invertirse, lo importante es que una sea PWM y la otra TTL para lograr la inversión del giro del motor en ambos sentidos.
 
-Para setear el porcentaje de dutycycle que le correspondía a cada onda PWM se utilizaron las funciones en [main.c](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/main.c) SetPWM_v_b y SetPWM_r_n
+Para setear el porcentaje de dutycycle que le correspondía a cada onda PWM se utilizaron las funciones en [main.c](https://github.com/Kratos3883/BallSeeker/blob/master/BallSeeker/main.c) SetPWM_v_b y SetPWM_r_n
 
 ```c
 void SetPWM_v_b(unsigned short porc, bool dir)
@@ -66,7 +66,7 @@ void SetPWM_v_b(unsigned short porc, bool dir)
 ```
 
 
-En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Firmware/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente. 
+En vista de que cada motor necesitaba de un mínimo de voltaje para arrancar, en el archivo [Events.h](https://github.com/Kratos3883/BallSeeker/blob/master/BallSeeker/Events.h) se les asignó una velocidad media a partir de la cual se le sumaría o restaría porcentaje al dutycycle para ir más rápido o más lento respectivamente. 
 
 
 
