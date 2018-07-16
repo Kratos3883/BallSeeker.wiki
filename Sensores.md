@@ -1,6 +1,8 @@
 # Caracterización de Sensor Sharp
 ## Descripción del método a seguir
 
+Para determinar la forma de la curva que describe el comportamiento del sensor de proximidad Sharp se utilizó una cinta métrica, de un lado el sensor y del otro una hoja blanca, centímetro a centímetro se registró el valor del voljate de salida del sensor y al graficar los resultados se obtuvo:
 
-***
+
+
 Para esta parte se procedió con la caracterización del sensor de proximidad (SHARP), para esto se colocó una cinta métrica y el sensor en un extremo y se colocó una lámina opaca a un extremo, se procedió, centímetro a centímetro, a medir el voltaje que mide el sensor cuando la lámina está a una distancia fija, y con esto se construyó una tabla de excel con la que posteriormente se graficó la curva respectiva, la cual se le realizó una ajuste de curva polinómica y posteriormente se programó en el microprocesador. La programación del código se hizo de la siguiente manera: se tomaba la medición del sharp, luego se pasaba este valor a valores de voltaje a través de una regla de 3 en función de cuántos voltios sacaba el sensor cuando el ADC medía determinado valor, luego este valor en voltios se pasaba, a través del polinomio ajustado de la curva de Excel mencionada anteriormente, se procede a pasar el valor de voltaje a centímetros, y con esto se determinaba a qué distancia debía el robot parar, avanzar o retroceder, en función a la distancia que éste estuviese del objeto. Posteriormente se empezaron a tener problemas con el comportamiento del sensor, y se concluyó que era mejor y más eficiente trabajar con la medida tomada por el ADC y con base en esa medida realizar una tabla de caracterización nuevamente, de esta forma sí se comportó de manera correcta el sensor y la respuesta del robot ante un objeto, ya sea alejándose o acercándose. 
