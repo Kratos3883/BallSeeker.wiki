@@ -19,8 +19,9 @@ Otro comando importante es *Track color* (TC), TC seguido del color que se desea
 `
 TC R+ R- G+ G- B+ B-
 M mx my x1 y1 x2 y2 pixels confidence\r
-
 `
+
+
 R+, B+, G+ y R-, G-, B- son los valores máximo y mínimo de rojo, verde y azul que puede tener el color que se busca. 
 
 La combinacion de ambos procesos (GM y TC) genera entonces el proceso para poder hacer seguimiento simple y eficiente de un objeto con un determinado color.
