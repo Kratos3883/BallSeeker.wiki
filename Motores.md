@@ -16,7 +16,7 @@ Todas estas constantes son medidas de forma experimental pues los parámetros es
  - **Ra** se determinó por la curva característica de voltaje corriente del motor, deteniendo el eje del motor Vemf es cero y para tiempos mayores al tiempo característicos del sistema (unos pocos segundos) La es un corto circuito, para diferentes valores de Voltaje de entrada se mide la corriente que consume el motor.
 
 
-<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.png"  alt= "motor VI" height="400" width = "700">
+<img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_VI.png"  alt= "motor VI" height="300" width = "700">
 
 
   La pendiente de cada curva es la Ra de cada motor, para v_b Ra=2.53 Ohms y para r_n Ra=1.9 Ohms.
@@ -37,7 +37,7 @@ Con los parámetros definidos se realizó el modelado en MATLAB ([Scipt disponib
 
 <img src="https://github.com/Kratos3883/BallSeeker/blob/master/Wiki/motores_step_resp.png"  alt= "Modelo motores" height="400" width = "700">
 
-El motor r_n tiene un máximo sobrepico de 23%, tiempo de establecimiento de 1.47ms y error en estado estacionario de 9%  mientras que el motor v_b no tiene sobrepico, tiempo de respuesta de 1.14ms y error en estado estacionario de prácticamente 0%. El error en estado estacionario del motor r_n significó una diferencia en el dutycycle de la onda PWM que alimentaba al driver de cada motor.
+La respuesta transitoria de ambos motores no es sustancialmente diferente, ninguno de los dos tiene un máximo pico representativo y son lo suficientemente rápidos, sin embargo, aun cuando tienen el mismo tiempo de establecimiento 0.8ms, el motor r_n tiene un error en estado estacionario de 9% que el v_b no tiene. El error en estado estacionario del motor r_n significó una diferencia en el duty cycle de la onda PWM que alimentaba al driver de cada motor.
 
 Para procurar el movimiento de cada motor se utilizó un integrado que en su interior tenía dos puentes H ([L293D](https://github.com/Kratos3883/BallSeeker/blob/master/Motores/Documentacion/l293.pdf))
 
