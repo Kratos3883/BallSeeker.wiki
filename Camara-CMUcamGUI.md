@@ -18,14 +18,16 @@ Otro comando importante es *Track color* (TC), TC seguido del color que se desea
 
 `TC R+ R- G+ G- B+ B-`
 
-`M mx my x1 y1 x2 y2 pixels confidence\r`
-
-
 ***R+, B+, G+ y R-, G-, B-*** son los valores máximo y mínimo de rojo, verde y azul que puede tener el color que se busca. 
 
-La combinacion de ambos procesos (GM y TC) genera entonces el proceso para poder hacer seguimiento simple y eficiente de un objeto con un determinado color.
+`M mx my x1 y1 x2 y2 pixels confidence\r`
 
-Se creo una funcion llamada "Reconfiguracion_Facial", encargada de realizar el proceso de seteo y envio de comandos a la camara. Funciona de la siguiente manera:
+***mx*** es un valor que va de 0 a 80 e indica la cordenada x del centroide el objeto que se está trackeando. 0 significa que el objeto no se encuentra en el plano de vista de la cámara, entre 0 y 40 el objeto está a la derecha del centro de la imagen que registra la cámara, entre 40 y 80 el objeto está a la izquierda del centro de la imagen que registra la cámara.
+ 
+
+El envío de ambos comandos (GM y TC) permite hacer seguimiento de un objetos con determinado color.
+
+En el código desarrollado se creó una función llamada "Reconfiguracion_Facial", encargada de realizar el proceso de seteo y envio de comandos a la camara, al encender el sistema se le presenta a la cámara el objeto a seguir y el programa comienza a funcionar. Funciona de la siguiente manera:
 
 ```c
 void Reconfiguracion_Facial()
