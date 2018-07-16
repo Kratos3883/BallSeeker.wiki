@@ -1,7 +1,9 @@
 # Caracterización de Sensor Sharp
 ## Descripción del método a seguir
 
-Para determinar la forma de la curva que describe el comportamiento del sensor de proximidad Sharp se utilizó una cinta métrica, de un lado el sensor y del otro una hoja blanca, centímetro a centímetro se registró el valor del voljate de salida del sensor y al graficar los resultados se obtuvo:![Curva de caracterización](https://github.com/Kratos3883/BallSeeker/tree/master/Wiki/sharp.png)
+Para determinar la forma de la curva que describe el comportamiento del sensor de proximidad Sharp se utilizó una cinta métrica, de un lado el sensor y del otro una hoja blanca, centímetro a centímetro se registró el valor del voljate de salida del sensor y al graficar los resultados se obtuvo:
+
+![Curva de caracterización](https://github.com/Kratos3883/BallSeeker/tree/master/Wiki/sharp.png)
 
 
 
